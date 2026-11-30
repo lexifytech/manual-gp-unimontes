@@ -135,6 +135,36 @@ export const naeOrientacoes = [
   "Em situação de urgência, utilize os serviços públicos de emergência e saúde adequados; não considere a Universidade substituta de atendimento médico de urgência.",
 ];
 
+/** Material institucional do Plantão Psicológico (QR + horários) — conferir no local se houver alteração. */
+export const plantaoPsicologico = {
+  local: "1º andar do Prédio 1 (CCSA)",
+  semAgendamento: true,
+  horarios: [
+    { dia: "Segunda-feira", faixas: ["08h às 12h", "17:30 às 20:40"] },
+    { dia: "Terça-feira", faixas: ["14:30 às 18:30"] },
+    { dia: "Quarta-feira", faixas: ["08h às 12h", "17:30 às 20:40"] },
+    { dia: "Sexta-feira", faixas: ["08h às 12h"] },
+  ] as const,
+};
+
+/** Apresentação do Projeto de Intervenção (AIEX) — trânsito na Escola Estadual Francisco Sá. */
+export const apresentacaoIntervencaoTransito = {
+  titulo: "Conscientização de crianças sobre regras de trânsito",
+  subtitulo:
+    "Implementação de ações educativas como instrumento de prevenção de acidentes",
+  organizacao: "Escola Estadual Francisco Sá, Montes Claros (MG)",
+  equipe: [
+    "Andrey Ruas Pereira",
+    "Anna Luisa Ribeiro Soares",
+    "Kessia Emanuele Alves Freitas",
+  ],
+  orientadora: "Profª June Marize Castro Silva",
+  pdfPublicPath: "/docs/apresentacao-conscientizacao-transito-escola-francisco-sa.pdf",
+  qrImagePath: "/qr-apresentacao-transito-escola-francisco-sa.png",
+  pdfProductionUrl:
+    "https://lexifytech.github.io/manual-gp-unimontes/docs/apresentacao-conscientizacao-transito-escola-francisco-sa.pdf",
+} as const;
+
 export const ouvidoriaTexto =
   "Quando a informação não for localizada ou o atendimento não resolver a demanda, consulte os canais institucionais de atendimento e ouvidoria indicados no portal. A página do campus informa Disque-Ouvidoria 162. Para dúvidas simples, prefira primeiro o setor responsável; para reclamação, sugestão, denúncia ou pedido formal, utilize o canal oficial apropriado e registre protocolo.";
 

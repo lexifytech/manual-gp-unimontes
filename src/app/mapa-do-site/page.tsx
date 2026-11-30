@@ -37,7 +37,7 @@ export default function MapaDoSitePage() {
         </li>
         <li>
           <Link href="/primeiros-30-dias/" className="text-uni-link underline font-medium">
-            Primeiros 30 dias
+            Start Acadêmico
           </Link>
         </li>
         <li>

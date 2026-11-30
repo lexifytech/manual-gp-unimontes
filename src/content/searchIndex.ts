@@ -40,7 +40,7 @@ function flatten(): SearchDocument[] {
     {
       id: "vida",
       title: "Vida acadêmica AACC AIEX notas WebGiz",
-      body: "AACC 100 horas AIEX 195 PEAES 05/2026 NAE CAE avaliação 70 prova final WebGiz matrícula frequência",
+      body: "AACC 100 horas AIEX 195 Projeto de Intervenção trânsito Escola Francisco Sá apresentação PDF QR PEAES 05/2026 NAE CAE Plantão Psicológico saúde mental CCSA prédio 1 avaliação 70 prova final WebGiz matrícula frequência",
       href: "/vida-academica/",
     },
     {

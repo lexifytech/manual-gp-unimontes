@@ -65,7 +65,7 @@ export default function HomePage() {
           <Card href="/campus/" title="Campus e serviços" description="Prédios, biblioteca, RU, contatos e deslocamento." icon="🏛️" />
           <Card href="/matriz/" title="Matriz curricular" description="Disciplinas por período, EAD e carga horária." icon="📚" />
           <Card href="/pesquisa/" title="Pesquisa" description="GEPAD, iniciação científica e eventos." icon="🔬" />
-          <Card href="/primeiros-30-dias/" title="Primeiros 30 dias" description="Checklist para ingressantes." icon="✅" />
+          <Card href="/primeiros-30-dias/" title="Start Acadêmico" description="Checklist para ingressantes." icon="✅" />
         </div>
       </section>
 

@@ -3,12 +3,12 @@ import { first30Days } from "@/content/paths";
 import { PAGE_SOURCES } from "@/content/pageSources";
 import { pageTitle } from "@/lib/metadata";
 
-export const metadata = pageTitle("Primeiros 30 dias");
+export const metadata = pageTitle("Start Acadêmico");
 
 export default function Primeiros30DiasPage() {
   return (
     <PageShell
-      title="Primeiros 30 dias"
+      title="Start Acadêmico"
       lead="Checklist prático para ingressantes."
       source={PAGE_SOURCES.primeiros30}
       sourceDate="13/11/2026"
