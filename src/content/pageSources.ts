@@ -16,6 +16,7 @@ export const PAGE_SOURCES = {
   corpoDocente: "Página do curso; GEPAD; Departamento de Administração",
   modelos: "Orientações da coordenação e dos setores — Unimontes",
   diagnostico: "Enquete com acadêmicos do curso (2026); projeto de intervenção GP",
+  trabalhos: "Projeto de intervenção GP (2026); materiais produzidos pela equipe discente",
   fontes: "Links institucionais listados abaixo",
   sugestoes: "Projeto de intervenção GP; canal de feedback aos mantenedores do manual",
   mapaDoSite: "Estrutura de navegação do manual acadêmico GP",

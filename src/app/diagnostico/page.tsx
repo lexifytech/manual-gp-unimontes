@@ -29,6 +29,10 @@ export default function DiagnosticoPage() {
       <ResearchSurveySection />
 
       <p className="mt-6">
+        <Link href="/trabalhos/" className="text-uni-link underline font-medium">
+          Trabalhos acadêmicos do projeto
+        </Link>
+        {" · "}
         <Link href="/sobre/" className="text-uni-link underline font-medium">
           Sobre este site e limites da compilação
         </Link>

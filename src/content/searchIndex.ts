@@ -26,6 +26,12 @@ function flatten(): SearchDocument[] {
       href: "/diagnostico/",
     },
     {
+      id: "trabalhos",
+      title: "Trabalhos acadêmicos projeto intervenção",
+      body: "manual site QR apresentação trânsito Escola Francisco Sá PDF pesquisa diagnóstico equipe June Marize Castro Silva AIEX produto digital",
+      href: "/trabalhos/",
+    },
+    {
       id: "curso",
       title: "Apresentação do curso",
       body: "Tecnologia Gestão Pública CCSA vespertino noturno coordenação Françoise PPC TCC Projeto de Intervenção",
@@ -40,7 +46,7 @@ function flatten(): SearchDocument[] {
     {
       id: "vida",
       title: "Vida acadêmica AACC AIEX notas WebGiz",
-      body: "AACC 100 horas AIEX 195 Projeto de Intervenção trânsito Escola Francisco Sá apresentação PDF QR PEAES 05/2026 NAE CAE Plantão Psicológico saúde mental CCSA prédio 1 avaliação 70 prova final WebGiz matrícula frequência",
+      body: "AACC 100 horas AIEX 195 Projeto de Intervenção trabalhos acadêmicos PEAES 05/2026 NAE CAE Plantão Psicológico saúde mental CCSA prédio 1 avaliação 70 prova final WebGiz matrícula frequência",
       href: "/vida-academica/",
     },
     {

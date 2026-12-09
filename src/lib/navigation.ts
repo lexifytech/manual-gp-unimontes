@@ -6,6 +6,7 @@ export const mainNav: NavItem[] = [
   { href: "/acessibilidade/", label: "Acessibilidade" },
   { href: "/curso/", label: "O Curso" },
   { href: "/diagnostico/", label: "Pesquisa" },
+  { href: "/trabalhos/", label: "Trabalhos" },
   { href: "/matriz/", label: "Matriz Curricular" },
   { href: "/vida-academica/", label: "Vida Acadêmica" },
   { href: "/ensino/", label: "Ensino" },

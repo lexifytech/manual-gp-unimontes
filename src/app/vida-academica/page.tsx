@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import { PageShell } from "@/components/layout/PageShell";
 import { DataTable, Th } from "@/components/ui/DataTable";
@@ -6,7 +7,6 @@ import { ExternalLink } from "@/components/ui/ExternalLink";
 import { ContactChip } from "@/components/ui/ContactChip";
 import { aaccActivities } from "@/content/aacc";
 import {
-  apresentacaoIntervencaoTransito,
   naeOrientacoes,
   peaesNotaEdital,
   peaesRoteiro,
@@ -71,38 +71,13 @@ export default function VidaAcademicaPage() {
         Projeto de Intervenção I e II. Detalhamento completo no PPC.
       </p>
 
-      <h3>Apresentação de intervenção — educação para o trânsito</h3>
       <p>
-        Slides do projeto <strong>{apresentacaoIntervencaoTransito.titulo}</strong>:{" "}
-        {apresentacaoIntervencaoTransito.subtitulo}. Organização:{" "}
-        {apresentacaoIntervencaoTransito.organizacao}. Equipe:{" "}
-        {apresentacaoIntervencaoTransito.equipe.join(", ")}. Orientação:{" "}
-        {apresentacaoIntervencaoTransito.orientadora}.
+        Apresentações, manual e pesquisa do projeto de intervenção do curso estão reunidos em{" "}
+        <Link href="/trabalhos/" className="text-uni-link font-semibold underline">
+          Trabalhos acadêmicos
+        </Link>
+        .
       </p>
-      <p>
-        <a
-          href={withBasePath(apresentacaoIntervencaoTransito.pdfPublicPath)}
-          className="text-uni-link font-semibold underline"
-        >
-          Abrir apresentação em PDF
-        </a>
-        {" · "}
-        <ExternalLink href={apresentacaoIntervencaoTransito.pdfProductionUrl}>
-          Link para leitura pelo celular (site publicado)
-        </ExternalLink>
-      </p>
-      <figure className="not-prose my-6 inline-block rounded-xl border border-uni-border bg-white p-4">
-        <Image
-          src={withBasePath(apresentacaoIntervencaoTransito.qrImagePath)}
-          alt={`QR code que abre a apresentação em PDF: ${apresentacaoIntervencaoTransito.titulo}`}
-          width={212}
-          height={212}
-          className="w-[min(280px,100%)] h-auto mx-auto"
-        />
-        <figcaption className="text-sm text-uni-muted mt-3 max-w-xs text-center">
-          Escaneie para abrir o PDF no telefone ({apresentacaoIntervencaoTransito.pdfProductionUrl}).
-        </figcaption>
-      </figure>
 
       <h2>Avaliação (Arts. 98–101, Normas de Graduação)</h2>
       <ul>
